@@ -3,11 +3,16 @@
 // import reactLogo from './assets/react.svg'
 // import viteLogo from './assets/vite.svg'
 import './App.css';
+import Dashboard from './components/Dashboard/dashboard';
 
 function App() {
   //const [count, setCount] = useState(0)
 
-  return <></>;
+  return (
+    <>
+      <Dashboard></Dashboard>
+    </>
+  );
 }
 
 export default App;
