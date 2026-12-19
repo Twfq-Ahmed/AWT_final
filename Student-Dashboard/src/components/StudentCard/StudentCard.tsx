@@ -1,5 +1,8 @@
 import type { StudentCardProps } from '../../type/student-type';
+import CourseTag, { type CourseColor } from '../CourseTag/CourseTag';
 import './StudentCard.css';
+
+const courseColors: CourseColor[] = ['lavender', 'teal', 'sand'];
 
 export default function StudentCard({
   name,
@@ -7,6 +10,7 @@ export default function StudentCard({
   avatar,
   cgpa,
   major,
+  courses,
 }: StudentCardProps) {
   const initials = name
     .trim()
@@ -41,6 +45,20 @@ export default function StudentCard({
           <dd>{cgpa.toFixed(2)}</dd>
         </div>
       </dl>
+
+      <div className="student-courses">
+        <h3 className="student-courses-label">Enrolled Courses</h3>
+
+        <div className="student-course-list">
+          {courses.map((course, index) => (
+            <CourseTag
+              key={course}
+              courseName={course}
+              color={courseColors[index % courseColors.length]}
+            />
+          ))}
+        </div>
+      </div>
     </article>
   );
 }

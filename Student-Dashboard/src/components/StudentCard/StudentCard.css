@@ -125,6 +125,28 @@
   font-variant-numeric: tabular-nums;
 }
 
+.student-courses {
+  margin-top: 12px;
+  padding-top: 12px;
+
+  /* border-top: 1px solid var(--card-border); */
+}
+
+.student-courses-label {
+  margin: 0 0 8px;
+
+  color: var(--secondary);
+  font-size: var(--font-size-label);
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.student-course-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
 /* Accessibility */
 
 @media (prefers-reduced-motion: reduce) {

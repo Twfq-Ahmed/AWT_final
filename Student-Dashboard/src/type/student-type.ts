@@ -4,4 +4,5 @@ export interface StudentCardProps {
   avatar: string;
   cgpa: number;
   major: string;
+  courses: string[];
 }

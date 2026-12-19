@@ -1,0 +1,33 @@
+.course-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 9px;
+
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.4;
+
+  border: 1px solid transparent;
+  border-radius: 5px;
+
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.course-tag--lavender {
+  color: var(--accent);
+  background: #c7b3f212;
+  border-color: #c7b3f224;
+}
+
+.course-tag--teal {
+  color: #a2d4c6;
+  background: #8acbb512;
+  border-color: #8acbb524;
+}
+
+.course-tag--sand {
+  color: #dfc6a1;
+  background: #dfc6a112;
+  border-color: #dfc6a124;
+}
